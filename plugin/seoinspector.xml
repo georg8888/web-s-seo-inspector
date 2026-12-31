@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extension type="plugin" group="console" method="upgrade">
+    <name>Console - WEB-S SEO Inspector</name>
+    <author>WEB-S</author>
+    <authorUrl>https://web-s.kz/</authorUrl>
+    <creationDate>2026-12</creationDate>
+    <copyright>Copyright (C) 2026 WEB-S</copyright>
+    <license>GNU General Public License version 2 or later</license>
+    <version>0.1.0</version>
+    <description>Read-only SEO checks for saved HTML pages using Joomla CLI.</description>
+    <namespace path="src">Webs\Plugin\Console\SeoInspector</namespace>
+    <files>
+        <folder plugin="seoinspector">services</folder>
+        <folder>src</folder>
+        <filename>LICENSE</filename>
+    </files>
+</extension>
